@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap"
+        rel="stylesheet">
+    <title>Game Score Emulator</title>
+</head>
+
+<body>
+    <header></header>
+    <main>
+        <div class="score_board-main">
+            <div class="title_section section">
+                <span>HOME</span>
+                <span>GUEST</span>
+            </div>
+            <div class="score_section section">
+                <div id="home-board" class="score_board"></div>
+                <div id="guest-board" class="score_board"></div>
+            </div>
+            <div class="add_point-section section">
+                <div class="points_section">
+                    <div id="home-1" class="points" onclick="pointsAdd(1,'home')">+1</div>
+                    <div id="home-2" class="points" onclick="pointsAdd(2,'home')">+2</div>
+                    <div id="home-3" class="points" onclick="pointsAdd(3,'home')">+3</div>
+                </div>
+                <div class="points_section">
+                    <div id="guest-1" class="points" onclick="pointsAdd(1, 'guest')">+1</div>
+                    <div id="guest-2" class="points" onclick="pointsAdd(2, 'guest')">+2</div>
+                    <div id="guest-3" class="points" onclick="pointsAdd(3, 'guest')">+3</div>
+                </div>
+            </div>
+            <div class="extra_cont-section section">
+                <button id="new-game-btn" class="new_game-btn">New Game</button>
+            </div>
+        </div>
+
+    </main>
+    <footer></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
